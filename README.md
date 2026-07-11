@@ -63,7 +63,7 @@ The project demonstrates how Artificial Intelligence can support early-stage pha
 - Pandas
 - NumPy
 - Open-source Machine Learning community
-- 
+
 ## This is the Test Project link 
 
 

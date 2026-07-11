@@ -1,22 +1,28 @@
-PharmaXplore – AI-Powered Drug Discovery Platform
+# 🧬 PharmaXplore – AI-Powered Drug Discovery Platform
 
-🔍 Overview
+## 🔍 Overview
 
-PharmaXplore is an AI-powered pharmaceutical research platform that helps researchers analyze molecular data and generate AI-assisted predictions for drug discovery. The application provides an intuitive interface for molecule analysis, prediction visualization, and AI-driven insights to support early-stage pharmaceutical research.
+PharmaXplore is an AI-powered web application designed to assist in pharmaceutical research by analyzing molecular and drug-related data. The application enables users to provide input parameters and receive machine learning-based predictions through an interactive Streamlit interface.
 
-🌟 Key Highlights
+The project demonstrates how Artificial Intelligence can support early-stage pharmaceutical analysis and decision-making by combining machine learning with an easy-to-use web application.
 
-AI-powered pharmaceutical prediction system
+---
 
-Interactive Streamlit web application
+## 🌟 Key Highlights
 
-Machine learning-based prediction
+✅ AI-powered pharmaceutical prediction system
 
-Real-time prediction interface
+🧬 Interactive Streamlit web application
 
-Simple and user-friendly UI
+📊 Machine learning-based prediction
 
-Fast and lightweight deployment using Streamlit
+⚡ Real-time prediction interface
+
+🎨 Simple and user-friendly UI
+
+📈 Fast and lightweight deployment using Streamlit
+
+---
 
 ## 🛠️ Tech Stack
 
